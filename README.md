@@ -1,15 +1,13 @@
-# To-Do-List-Tkinter
-Python Tkinter To-Do List Application
 To-Do List Application
 
 Project Description
 
-The To-Do List Application is a Python GUI-based project developed using Tkinter. It helps users manage their daily tasks easily.
+This project is a simple To-Do List application developed using Python and Tkinter. It helps users manage their daily tasks.
 
 Features
 
 - Add new tasks
-- Delete selected tasks
+- Delete tasks
 - Mark tasks as completed
 - Clear all tasks
 - User-friendly graphical interface
@@ -18,15 +16,15 @@ Technologies Used
 
 - Python
 - Tkinter
-- GUI Programming
 
 How to Run
 
-1. Install Python.
-2. Save the code as todo_list.py.
-3. Open the file using Python IDLE or VS Code.
-4. Run the program.
+1. Open the Python file.
+2. Run "todo_list.py".
+3. Use the buttons to manage tasks.
 
-Developed By
+Internship Details
 
-Maanasa S
+- Internship Provider: CODTECH IT Solutions
+- Intern ID: CIS612
+- Task: Task 2 – To-Do List Application
